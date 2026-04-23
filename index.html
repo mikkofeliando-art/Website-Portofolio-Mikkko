@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Portofolio Mikko</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    color: #333;
+}
+
+/* HEADER HERO */
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url(https://i.pinimg.com/1200x/16/7a/30/167a30e5da5ca6d51f37584a14973b2e.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero {
+    animation: fadeUp 1.5s ease;
+}
+
+.hero h1 {
+    font-size: 50px;
+    letter-spacing: 3px;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+.btn {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 12px 25px;
+    background: #1abc9c;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #16a085;
+    transform: scale(1.1);
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(12px);
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 25px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #1abc9c;
+}
+
+/* SECTION */
+section {
+    padding: 60px 10%;
+}
+
+/* GLASS CARD */
+.card {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    color: #fff;
+    animation: fadeUp 1s ease;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+    color: white;
+}
+
+/* ANIMATION */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>PORTOFOLIO MIKKO</h1>
+        <p>Karya Nyata dari Proses Belajar</p>
+        <a href="#about" class="btn">Mulai Jelajah</a>
+    </div>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html">Video</a>
+    <a href="project.html">Project</a>
+</nav>
+
+<section id="about">
+<div class="grid">
+
+<div>
+    <div class="card">
+        <h2>Selamat Datang</h2>
+        <p>Website ini dibuat sebagai media untuk menampilkan hasil Ujian Praktik Terintegrasi serta perkembangan kemampuan saya selama belajar.</p>
+    </div>
+
+    <div class="card">
+        <h2>Topik Argumentasi</h2>
+        <p>Saya mengangkat pentingnya internship curriculum karena pengalaman kerja nyata membantu siswa lebih siap menghadapi masa depan.</p>
+    </div>
+
+    <div class="card">
+        <h2>Harapan</h2>
+        <p>Saya berharap karya ini dapat menginspirasi dan memberikan pemahaman kepada siswa lain untuk terus berkembang.</p>
+    </div>
+</div>
+
+<div class="gallery">
+    <img src="dkandang.jpg">
+    <img src="dkambing.jpg">
+    <img src="deorang.jpg">
+    <img src="dfoto.jpg">
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Mikko Felliando | SMPIT Al Haraki</p>
+</footer>
+
+</body>
+</html>

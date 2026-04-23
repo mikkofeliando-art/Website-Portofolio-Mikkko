@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Video | Mikko</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url(https://i.pinimg.com/1200x/16/7a/30/167a30e5da5ca6d51f37584a14973b2e.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(12px);
+    background: rgba(0,0,0,0.6);
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a.active {
+    color: #1abc9c;
+    border-bottom: 2px solid #1abc9c;
+}
+
+nav a:hover {
+    color: #1abc9c;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    margin: 40px auto;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    animation: fadeUp 1s ease;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+/* VIDEO */
+.video-box {
+    text-align: center;
+}
+
+.video-box iframe {
+    width: 100%;
+    max-width: 800px;
+    height: 450px;
+    border-radius: 15px;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.7);
+}
+
+/* ANIMASI */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .video-box iframe {
+        height: 250px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>VIDEO PEMBELAJARAN</h1>
+    <p>Karya Argumentasi Saya</p>
+</header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="video.html" class="active">Video</a>
+    <a href="project.html">Project</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>Video Argumentasi</h2>
+<p>
+Video ini berisi penyampaian teks argumentasi tentang pentingnya internship curriculum bagi siswa,
+yang bertujuan untuk memberikan pemahaman tentang pentingnya pengalaman langsung di dunia kerja.
+</p>
+</div>
+
+<div class="card">
+<h2>Alasan Memilih Topik</h2>
+<p>
+Saya memilih topik ini karena pengalaman praktik sangat membantu siswa dalam memahami dunia kerja
+dan mempersiapkan masa depan yang lebih baik.
+</p>
+</div>
+
+<div class="card video-box">
+<h2>Video Karya Saya</h2>
+
+<iframe 
+src="https://www.youtube.com/embed/VIDEO_ID"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Mikko Felliando | SMPIT Al Haraki</p>
+</footer>
+
+</body>
+</html>
